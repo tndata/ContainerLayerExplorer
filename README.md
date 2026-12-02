@@ -132,7 +132,7 @@ You can change both values under `Limits` in `appsettings.json`. Start the tool 
 
 ## Learn more
 
-<!-- TODO at go-live: link the post, https://nestenius.se/net/how-container-images-work-container-layer-explorer/ -->
+- Read the introduction and four hands-on examples in my blog post [How Container Images Work: Container Layer Explorer (.NET)](https://nestenius.se/net/how-container-images-work-container-layer-explorer/).
 - I teach containers in my course [Introduction to Containers and Kubernetes](https://tn-data.se/courses/introduction-to-containers-and-kubernetes/).
 
 ## Trust and responsibility
