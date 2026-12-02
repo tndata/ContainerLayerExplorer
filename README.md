@@ -176,7 +176,7 @@ It then shows up on the start page.
 
 ### Is it free?
 
-Yes. It is open source under the [MIT licence](LICENSE).
+Yes. It is open source under the [MIT license](LICENSE).
 
 ## Contributing
 
